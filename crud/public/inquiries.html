@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultations Inquiry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Consultations Inquiry</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="patients.html">Patients</a>
+      <a href="consultations.html">Consultations</a>
+      <a href="inquiries.html">Inquiries</a>
+    </nav>
+  </header>
+
+  <main>
+    <p>All inquiry queries use the aggregate function COUNT.</p>
+
+    <div class="query-grid">
+      <fieldset>
+        <legend>1. Doctors by Specialization</legend>
+        <form data-query="specialization">
+          <label>Specialization
+            <input name="specialization" required>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Patients by Age Range</legend>
+        <form data-query="age">
+          <label>Minimum Age
+            <input name="minAge" type="number" min="0" required>
+          </label>
+          <label>Maximum Age
+            <input name="maxAge" type="number" min="0" required>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Consultations by Patient</legend>
+        <form data-query="patient">
+          <label>Patient
+            <select name="patientId" id="patientSelect" required>
+              <option value="">Select patient</option>
+            </select>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Consultations by Doctor</legend>
+        <form data-query="doctor">
+          <label>Doctor
+            <select name="doctorId" id="doctorSelect" required>
+              <option value="">Select doctor</option>
+            </select>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. Consultations by Date Range</legend>
+        <form data-query="date">
+          <label>Start Date
+            <input name="startDate" type="date" required>
+          </label>
+          <label>End Date
+            <input name="endDate" type="date" required>
+          </label>
+          <button type="submit">Search</button>
+        </form>
+      </fieldset>
+    </div>
+
+    <section>
+      <h2>Query Result</h2>
+      <p id="status"></p>
+      <div id="results" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/inquiries.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+main {
+  margin-top: 20px;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+}
+
+.form-buttons,
+.search-form,
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.search-form {
+  margin-bottom: 15px;
+}
+
+.search-form input {
+  flex: 1;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 7px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.menu-grid,
+.query-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+fieldset {
+  margin: 0;
+}
+
+#status,
+#resultStatus {
+  min-height: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 750px) {
+  .page-grid,
+  .menu-grid,
+  .query-grid {
+    grid-template-columns: 1fr;
+  }
+}
